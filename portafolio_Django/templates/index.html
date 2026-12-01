@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio - Memy Sylva</title>
+<style>
+  body{ margin:0; font-family:Arial; background:#1e3a8a; color:white; }
+  nav{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; padding:15px; }
+  nav a{ text-decoration:none; font-weight:bold; padding:10px 16px; border-radius:20px; font-size:13px; }
+  .nav-normal{ color:white; background:rgba(255,255,255,0.15); border:1px solid white; }
+  .nav-aktiv{ color:#1e3a8a; background:white; }
+</style>
+</head>
+<body>
+
+<!-- NAV - FILTUR AKTIV -->
+<nav>
+  <a href="#" onclick="showSlide(0); return false;" class="nav-aktiv" id="btn0">🏠 Home</a>
+  <a href="#" onclick="showSlide(1); return false;" class="nav-normal" id="btn1">About Me</a>
+  <a href="#" onclick="showSlide(2); return false;" class="nav-normal" id="btn2">Edukasun</a>
+  <a href="#" onclick="showSlide(3); return false;" class="nav-normal" id="btn3">Experience</a>
+  <a href="#" onclick="showSlide(4); return false;" class="nav-normal" id="btn4">Projetu</a>
+  <a href="#" onclick="showSlide(5); return false;" class="nav-normal" id="btn5">Kontaktu</a>
+  <a href="/admin/" style="color:#1e3a8a; background:#facc15;">⚙️ Admin</a>
+  <a href="/logout/" style="color:white; background:#ef4444;">🚪 Logout</a>
+</nav>
+
+<!-- SLIDE 0 - HOME -->
+<div class="slide" style="position:relative; padding:40px 230px 40px 40px; min-height:350px; display:block;">
+  <style>
+  @keyframes halai {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(20px); }
+    100% { transform: translateX(0); }
+  }
+  .bemvindu-halai {
+    animation: halai 2s ease-in-out infinite;
+    display: inline-block;
+    color: white;
+  }
+</style>
+
+<h1 class="bemvindu-halai" style="font-size:28px; line-height:1.2;">
+  BEMVINDU MAI<br>HAU NIA PORTAFOLIO
+</h1>
+  <p style="line-height:1.6;">Ola, Hau Nia Naran Memy da Sylva de jesus. <p>Hau Nia Hela Fatin Iha FatuAhiTimor-Leste.<p> Hau Nia Eskola Iha UNTL<p>Faculdade Engenharia Informatika</p>
+  <p style="line-height:1.6;">Hau mak estudante ida ne'ebe hakarak atu aprende no dezenvolve iha area Teknolojia.</p>
+  <img src="/static/images/Melo.jpg" style="position:absolute; right:30px; top:80px; width:180px; height:180px; object-fit:cover; border-radius:50%; border:4px solid white;">
+</div>
+
+  <!-- SLIDE 2 - About me-->
+  <div class="slide">
+  <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap; text-align: left;">
+    
+    <div style="flex: 1; min-width: 200px; text-align: center;">
+      <img src="/static/images/memy.jpeg" style="width: 100%; max-width: 230px; border-radius: 15px;">
+      <p style="font-weight: bold; margin-top: 8px;">Memy da Silva de Jesus</p>
+      <p style="color: #888; font-size: 13px;">Student @ UNTL - Timor-Leste</p>
+    </div>
+
+    <div style="flex: 2; min-width: 250px;">
+      <h2 style="font-size: 28px; margin: 0;">Hi there!</h2>
+      <p>Hau mak <b>Memy da Silva de Jesus</b>, estudante UNTL husi Timor-Leste. Hau iha paixão ba halo website, hakerek iha Blogger, no aprende Python ho Django.</p>
+      <p>Hau hakarak sai Web Developer ne'ebe halo website furak ba Timor-Leste.</p>
+      <p><b>Hau Nia Dalan:</b> Hau aprende HTML, CSS, JavaScript, PHP, Python no Database. Hau nia projetu dahuluk mak Blogger.</p>
+    </div>
+
+    
+  </div>
+</div>
+
+<!-- SLIDE 3 - Edukasaun -->
+<div class="slide">
+  <h2 style="font-size: 30px; margin: 0; text-align: center;">Edukasaun</h2>
+  <p style="text-align: center; color: #666; font-size: 14px; margin: 8px 0 20px;">Ensinu Secundario, universidade no fakuldade ne'ebé ha'u estuda iha ne'e</p>
+
+  <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+
+    <!-- CARD 1 - ESTV-GTI BECORA-->
+    <div style="flex: 1; min-width: 210px; max-width: 260px; background: #fff; border-top: 4px solid #f59e0b; border-radius: 15px; padding: 15px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+      <span style="background: #f59e0b; color: #fff; padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: bold;">ESKOLA SEKUNDÁRIU</span>
+      <img src="/static/images/STM.webp" style="width: 130px; height: 130px; object-fit: contain; margin: 12px auto; display: block;">
+      <h3 style="font-size: 16px; margin: 5px 0;">Escola Técnica Informática</h3>
+      <p style="color: #888; font-size: 13px; margin: 0;">ETI - Dili, Timor-Leste</p>
+      <p style="background: #f3e8ff; color: #7c3aed; display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 12px; margin-top: 10px;">Ha'u-nia eskola sekundáriu</p>
+    </div>
+
+    <!-- CARD 2 - UNTL -->
+    <div style="flex: 1; min-width: 210px; max-width: 260px; background: #fff; border-top: 4px solid #2563eb; border-radius: 15px; padding: 15px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+      <span style="background: #2563eb; color: #fff; padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: bold;">UNIVERSIDADE</span>
+      <img src="/static/images/UNTL.jfif" style="width: 130px; height: 130px; object-fit: contain; margin: 12px auto; display: block;">
+      <h3 style="font-size: 16px; margin: 5px 0;">Universidade Nacional Timor Lorosa'e</h3>
+      <p style="color: #888; font-size: 13px; margin: 0;">UNTL - Dili, Timor-Leste</p>
+      <p style="background: #eef2ff; color: #4f46e5; display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 12px; margin-top: 10px;">Sapientia et Veritas</p>
+    </div>
+
+    <!-- CARD 3 - FECT -->
+    <div style="flex: 1; min-width: 210px; max-width: 260px; background: #fff; border-top: 4px solid #7c3aed; border-radius: 15px; padding: 15px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+      <span style="background: #7c3aed; color: #fff; padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: bold;">FAKULDADE</span>
+      <img src="/static/images/FECT.webp" style="width: 130px; height: 130px; object-fit: contain; margin: 12px auto; display: block;">
+      <h3 style="font-size: 16px; margin: 5px 0;">Faculdade de Engenharia, Ciência e Tecnologia</h3>
+      <p style="color: #888; font-size: 13px; margin: 0;">FECT - UNTL</p>
+      <p style="background: #eef2ff; color: #4f46e5; display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 12px; margin-top: 10px;">Engenharia • Ciência • Tecnologia</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- SLIDE ESPERIENSIA - HANESAN FOTO, TETUN -->
+<div class="slide" style="display:none; padding:40px 20px; background:#0a1628; color:white; min-height:100vh;">
+  <div style="max-width:900px; margin:0 auto;">
+    
+    <h1 style="text-align:center; font-size:28px; margin-bottom:25px;">Hau Nia Viajen ✨</h1>
+
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+      
+      <!-- KARUK - EDUKASAUN -->
+      <div style="flex:1; min-width:280px;">
+        <h2 style="font-size:18px; margin-bottom:15px;">🎓 Edukasaun</h2>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #38bdf8; margin-bottom:12px;">
+          <p style="font-size:11px; color:#38bdf8;">📅 2026- Agora</p>
+          <b style="font-size:14px;">Lisensiatura - UNTL</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau estuda Informatika iha UNTL. Hau aprende halo website ne'ebe furak no bele loke iha telemovel no komputador.</p>
+        </div>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #38bdf8; margin-bottom:12px;">
+          <p style="font-size:11px; color:#38bdf8;">📅 2022 - 2024</p>
+          <b style="font-size:14px;">Ensinu Sekundariu Estv-Gti Becora- Dili</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau remata eskola iha Dili. Iha ne'e hau komesa gosta tekonolojia no aprende komputador.</p>
+        </div>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #38bdf8;">
+          <p style="font-size:11px; color:#38bdf8;">📅 2021-2022/p>
+          <b style="font-size:14px;">Kursu Komputador</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau tuir kursu komputador no aprende Microsoft Office, Design no Internet.</p>
+        </div>
+      </div>
+
+      <!-- KUANA - ESPERIENSIA -->
+      <div style="flex:1; min-width:280px;">
+        <h2 style="font-size:18px; margin-bottom:15px;">💼 Esperiensia</h2>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #f472b6; margin-bottom:12px;">
+          <p style="font-size:11px; color:#f472b6;">📅 2023-</p>
+          <b style="font-size:14px;">Estajiu iha Edukasaun Comoro</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau halo website ba kliente sira. Hau halo Portafolio, website loja no website eskola nian.</p>
+        </div>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #f472b6; margin-bottom:12px;">
+          <p style="font-size:11px; color:#f472b6;">📅 2025- 2026</p>
+          <b style="font-size:14px;">Aprende - Projetu Eskola</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau halo design poster, logo no website ba projetu eskola nian. </p>
+        </div>
+
+        <div style="background:#13233f; padding:15px; border-radius:10px; border-left:3px solid #f472b6;">
+          <p style="font-size:11px; color:#f472b6;">📅 2024</p>
+          <b style="font-size:14px;">Komputador</b>
+          <p style="font-size:12px; color:#cbd5e1; line-height:1.5; margin-top:5px;">Hau ajuda ema halo dokumentu, halo apresentasaun no hadia komputador ki'ik.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4 - Projetu-->
+<div class="slide">
+  <h2 style="font-size: 30px; margin: 0; text-align: center;">Ha'u-nia Projetu</h2>
+  <p style="text-align: center; color: #666; font-size: 14px; margin: 8px 0 20px;">Projetu sira ne'ebé ha'u halo ona</p>
+
+  <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; align-items: stretch;">
+
+    <!-- CARD 1 - WEBSITE -->
+    <div style="flex: 1; min-width: 220px; max-width: 270px; background: #fff; border-top: 4px solid #4f46e5; border-radius: 15px; padding: 20px; text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.08); display: flex; flex-direction: column;">
+      <div style="width: 50px; height: 50px; background: #eef2ff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 26px;">🌐</div>
+      <h3 style="font-size: 18px; margin: 15px 0 10px;">Website Pessoal</h3>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 0;">Website portfolio mak website ida ne'ebé uza atu hatudu perfil, habilidade, no servisu ka projetu sira ne'ebé ita halo.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;">Nia objetivu mak atu ajuda ema seluk konhese ita nia kapasidade, esperiénsia, no rezultadu servisu iha forma simples no profisionál.</p>
+      <div style="margin-top: auto; padding-top: 20px;">
+        <a href="https://memyblog2026.blogspot.com/" style="display: inline-block; background: linear-gradient(90deg, #4f46e5, #06b6d4); color: #fff; padding: 11px 18px; border-radius: 10px; font-size: 13px; font-weight: bold; text-decoration: none;">Husu Website</a>
+      </div>
+    </div>
+
+    <!-- CARD 2 - BLOG -->
+    <div style="flex: 1; min-width: 220px; max-width: 270px; background: #fff; border-top: 4px solid #06b6d4; border-radius: 15px; padding: 20px; text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.08); display: flex; flex-direction: column;">
+      <div style="width: 50px; height: 50px; background: #ecfeff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 26px;">📝</div>
+      <h3 style="font-size: 18px; margin: 15px 0 10px;">Blog Pessoal</h3>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 0;">Blog pessoal hau nian mak espasu ida atu fahe artigu, tutorial, no esperiénsia pessoal kona-ba estudu, teknolojia, no projetu sira ne'ebé hau aprende no halo. Iha blog ne'e, hau bele fahe koñesimentu, ideia, no informasaun útil ba ema seluk, liuliu kona-ba área ne'ebé hau interese no estuda.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;">👤 Naran: Memy Sylva de Jesus</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 5px 0 0;">✉️ Email: memysylva@gmail.com</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 5px 0 0;">📞 Nu.tel: 75767497</p>
+      <div style="margin-top: auto; padding-top: 20px;">
+        <a href="https://memyblog2026.blogspot.com/" style="display: inline-block; background: linear-gradient(90deg, #4f46e5, #06b6d4); color: #fff; padding: 11px 18px; border-radius: 10px; font-size: 13px; font-weight: bold; text-decoration: none;">Haree Blog</a>
+      </div>
+    </div>
+
+    <!-- CARD 3 - APLIKASAUN -->
+    <div style="flex: 1; min-width: 220px; max-width: 270px; background: #fff; border-top: 4px solid #ef4444; border-radius: 15px; padding: 20px; text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.08); display: flex; flex-direction: column;">
+      <div style="width: 50px; height: 50px; background: #fef2f2; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 26px;">💻</div>
+      <h3 style="font-size: 18px; margin: 15px 0 10px;">Aplikasaun Web</h3>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 0;">Aplikasaun web ba nesesidade edukasaun no negósiu.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;"><b>🎓 Sistema Biblioteca</b> - Sistema atu rejista livru, estudante, empréstimu no devolusaun livru.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;"><b>📊 Sistema Gestão Estudante</b> - Sistema atu rai no jere dadus estudante, turma no nota.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;"><b>📋 Sistema Presensa</b> - Sistema atu rejista no kontrola presensa estudante kada loron.</p>
+      <p style="color: #666; font-size: 13px; line-height: 1.7; margin: 10px 0 0;"><b>🛒 Website Loja Online</b> - Website atu hatudu produtu no fasilita prosesu fa'an produtu online.</p>
+      <div style="margin-top: auto; padding-top: 20px;">
+        <a href="#" style="display: inline-block; background: linear-gradient(90deg, #4f46e5, #06b6d4); color: #fff; padding: 11px 18px; border-radius: 10px; font-size: 13px; font-weight: bold; text-decoration: none;">Husu Aplikasaun</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- SLIDE 5 - KONTAKTU TETUN -->
+<div class="slide" style="display:none; padding:40px 30px; background:white; color:#111;">
+  <div style="display:flex; gap:30px; flex-wrap:wrap; max-width:900px; margin:0 auto;">
+    
+    <!-- KARUK - FORM -->
+    <div style="flex:1; min-width:280px;">
+      <p style="font-size:12px; letter-spacing:2px; color:#888;">MAI KONTAKTU</p>
+      <h1 style="font-size:28px; margin:5px 0 20px;">Mai Kontaktu Ho Ha'u 👋</h1>
+      
+      <label style="font-size:13px; font-weight:bold;">Naran</label>
+      <input type="text" placeholder="Hakerek O nia naran" style="width:100%; padding:10px; margin:5px 0 12px; border:1px solid #ddd; border-radius:8px;">
+
+      <label style="font-size:13px; font-weight:bold;">Email</label>
+      <input type="email" placeholder="Hakerek O nia Email" style="width:100%; padding:10px; margin:5px 0 12px; border:1px solid #ddd; border-radius:8px;">
+
+      <label style="font-size:13px; font-weight:bold;">Asuntu</label>
+      <input type="text" placeholder="Hakerek asuntu" style="width:100%; padding:10px; margin:5px 0 12px; border:1px solid #ddd; border-radius:8px;">
+
+      <label style="font-size:13px; font-weight:bold;">Mensajen</label>
+      <textarea placeholder="Hakerek O nia mensajen" rows="3" style="width:100%; padding:10px; margin:5px 0 12px; border:1px solid #ddd; border-radius:8px;"></textarea>
+
+      <label style="font-size:13px; font-weight:bold;">Servisu</label>
+      <select style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px;">
+        <option>Halo Website</option>
+        <option>Design</option>
+        <option>Seluk</option>
+      </select>
+
+      <button onclick="alert('Obrigada! Mensajen haruka ona!')" style="width:100%; margin-top:15px; padding:12px; background:#111; color:white; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">Haruka Mensajen →</button>
+    </div>
+
+    <!-- KUANA - FOTO + INFO -->
+    <div style="flex:1; min-width:280px; text-align:center;">
+      <p style="font-size:13px; color:#666; line-height:1.6;">Se O presiza informasaun, iha sujestaun, ka presiza ajuda, hau iha ne'e atu ajuda O.</p>
+      <img src="/static/images/memy.jpeg" style="width:100%; max-width:320px; height:320px; object-fit:cover; border-radius:12px; margin:10px 0;">
+      <p style="font-weight:bold; margin:5px 0;">Memy Sylva</p>
+      <p style="font-size:13px; color:#666;">📍 FatuAhi, Dili - Timor-Leste<br>📧 25100memy@email.com<br>📞 +670 74902955</p>
+    </div>
+
+  </div>
+</div>
+<script>
+function showSlide(n){
+  var slides = document.querySelectorAll('.slide');
+  slides.forEach(function(s){ s.style.display='none'; });
+  slides[n].style.display='block';
+  // Troka kor butaun
+  for(var i=0;i<=5;i++){
+    var b = document.getElementById('btn'+i);
+    if(i==n){ b.className='nav-aktiv'; } else { b.className='nav-normal'; }
+  }
+}
+</script>
+
+</body>
+</html>
